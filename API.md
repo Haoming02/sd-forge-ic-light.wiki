@@ -1,5 +1,3 @@
-## IC-Light API
-
 To use **IC-Light** via [API](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/API), add an `"IC Light"` object to the `"alwayson_scripts"` array in your payload, with the following <b><ins>13</ins></b> values:
 
 - **enable:** (`bool`) Enable :skull:
